@@ -1,5 +1,5 @@
 clc
-clear
+clear 
 
 sprites = simpleGameEngine('pixil-frame-0.png', 16, 16, 6, [1,1,1]); %load in sprites
 wantToPlay = true; % variable that will let game run infinitley
